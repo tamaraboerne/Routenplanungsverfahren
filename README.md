@@ -29,3 +29,4 @@ A central part of this work is the design and implementation of an **A\*-based s
 
 * The project simulates strategic decision-making under regulatory constraints.
 * Optimization criteria may include **distance, time, or number of stops**.
+* This project was developed as part of a **university coursework assignment** in the context of a software engineering curriculum.
